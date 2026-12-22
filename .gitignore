@@ -1,0 +1,8 @@
+# Dependencies, logs and local secrets.
+node_modules/
+*.log
+.env
+.env.*
+
+# Local package tarballs.
+*.tgz

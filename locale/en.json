@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer Scroll Guard",
+    "description": "Stops wheel scrolling from chaining from the composer's text area into the page behind it."
+  }
+}
